@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F2F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/settingsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESP32 Configuration"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/currentWiFi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current WiFi: Not Connected"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- ESP32 IP Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESP32 IP Address"
+            android:textStyle="bold"/>
+        <EditText
+            android:id="@+id/espIPInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. 192.168.4.1"
+            android:inputType="text"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ESP32 Port"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+        <EditText
+            android:id="@+id/espPortInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="80"
+            android:inputType="number"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stream Path"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+        <EditText
+            android:id="@+id/espStreamPathInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="/stream"
+            android:inputType="text"/>
+
+        <Button
+            android:id="@+id/btnSaveESPIP"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save ESP32 Settings"
+            android:layout_marginTop="8dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/btnTestESP32Connection"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Test Connection"/>
+            <Button
+                android:id="@+id/btnFindStreamEndpoint"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Find Stream"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginVertical="16dp"/>
+
+        <!-- WiFi Provisioning Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="WiFi Provisioning"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnScanWiFi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Scan WiFi Networks"/>
+
+        <Spinner
+            android:id="@+id/wifiNetworkSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="OR Manual SSID"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"/>
+        <EditText
+            android:id="@+id/wifiSSIDInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter SSID manually"/>
+
+        <EditText
+            android:id="@+id/wifiPasswordInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="WiFi Password"
+            android:inputType="textPassword"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnConnectWiFi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send WiFi Credentials to ESP32"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/espResponseText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ESP32 Status messages will appear here"
+            android:textColor="#555555"
+            android:layout_marginTop="16dp"
+            android:padding="8dp"
+            android:background="#E0E0E0"/>
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Main"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#757575"/>
+
+    </LinearLayout>
+</ScrollView>
